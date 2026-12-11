@@ -1,4 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ahmed 👋
+
+I'm a beginner Software Engineering student.
+
+🌱 Currently learning Python and programming.
+💻 Interested in Software Engineering and Cybersecurity.
+🚀 Building my skills and working on my first projects.
+
+### My Goals
+- Learn Python.
+- Improve my English.
+- Build real-world projects.
+- Study Software Engineering in Russia.
 
 <!--
 **ahmed0ashry/ahmed0ashry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,4 +25,4 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--
